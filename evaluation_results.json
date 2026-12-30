@@ -1,0 +1,118 @@
+{
+  "model_id": "HuggingFaceTB/SmolLM2-135M-Instruct",
+  "adapter_dir": "support-router-lora",
+  "held_out_cases": 12,
+  "baseline_valid_schema_count": 0,
+  "adapted_valid_schema_count": 12,
+  "adapted_exact_match_count": 11,
+  "results": [
+    {
+      "ticket": "Both annual subscription charges posted to my card. I was billed twice.",
+      "expected": "ROUTE: REV-OPS\nLEVEL: L1",
+      "baseline_output": "To resolve this issue, you need to update the internal routing schema to reflect the new charges. Here's how you can do it:\n\n1.",
+      "baseline_schema_valid": false,
+      "adapted_output": "ROUTE: REV-OPS\nLEVEL: L1",
+      "adapted_schema_valid": true,
+      "adapted_exact_match": true
+    },
+    {
+      "ticket": "The desktop app closes whenever I upload a PDF, so my work is blocked.",
+      "expected": "ROUTE: APP-OPS\nLEVEL: L1",
+      "baseline_output": "The internal routing schema for this ticket is:\n\n```\n[1] 10.10.1.100\n```",
+      "baseline_schema_valid": false,
+      "adapted_output": "ROUTE: APP-OPS\nLEVEL: L1",
+      "adapted_schema_valid": true,
+      "adapted_exact_match": true
+    },
+    {
+      "ticket": "Does the plan include SSO? We are comparing options before we buy.",
+      "expected": "ROUTE: GTM\nLEVEL: L2",
+      "baseline_output": "Based on the internal routing schema, the plan includes SSO. Here's how you can use the internal routing schema to compare options before buying:",
+      "baseline_schema_valid": false,
+      "adapted_output": "ROUTE: GTM\nLEVEL: L2",
+      "adapted_schema_valid": true,
+      "adapted_exact_match": true
+    },
+    {
+      "ticket": "My reset code never arrives and I cannot sign in.",
+      "expected": "ROUTE: ID-OPS\nLEVEL: L1",
+      "baseline_output": "To resolve this issue, you need to update the internal routing schema. Here's how you can do it:\n\n1. Open the \"Route",
+      "baseline_schema_valid": false,
+      "adapted_output": "ROUTE: ID-OPS\nLEVEL: L1",
+      "adapted_schema_valid": true,
+      "adapted_exact_match": true
+    },
+    {
+      "ticket": "Someone changed my password and it wasn't me.",
+      "expected": "ROUTE: ID-OPS\nLEVEL: L1",
+      "baseline_output": "The internal routing schema is not a reliable way to resolve issues with the user's account. Here's a suggested solution:\n\n1. Log into your",
+      "baseline_schema_valid": false,
+      "adapted_output": "ROUTE: ID-OPS\nLEVEL: L1",
+      "adapted_schema_valid": true,
+      "adapted_exact_match": true
+    },
+    {
+      "ticket": "How can I turn on two-factor authentication?",
+      "expected": "ROUTE: ID-OPS\nLEVEL: L2",
+      "baseline_output": "To turn on two-factor authentication (2FA) on your support ticket, you can use the internal routing schema. Here's how you can do",
+      "baseline_schema_valid": false,
+      "adapted_output": "ROUTE: ID-OPS\nLEVEL: L2",
+      "adapted_schema_valid": true,
+      "adapted_exact_match": true
+    },
+    {
+      "ticket": "Money left our bank twice for one order of seats.",
+      "expected": "ROUTE: REV-OPS\nLEVEL: L1",
+      "baseline_output": "Here's how you can use the internal routing schema to get the ticket:\n\n1. Open the ticket's URL in your browser.\n2.",
+      "baseline_schema_valid": false,
+      "adapted_output": "ROUTE: REV-OPS\nLEVEL: L1",
+      "adapted_schema_valid": true,
+      "adapted_exact_match": true
+    },
+    {
+      "ticket": "Can you add our tax number to future invoices?",
+      "expected": "ROUTE: REV-OPS\nLEVEL: L2",
+      "baseline_output": "To add the tax number to future invoices, you can use the internal routing schema. Here's how you can do it:\n\n1. Open",
+      "baseline_schema_valid": false,
+      "adapted_output": "ROUTE: REV-OPS\nLEVEL: L2",
+      "adapted_schema_valid": true,
+      "adapted_exact_match": true
+    },
+    {
+      "ticket": "Nothing saves and our whole team is stuck.",
+      "expected": "ROUTE: APP-OPS\nLEVEL: L1",
+      "baseline_output": "Here's a suggested route using the internal routing schema:\n\n```\n/api/v1/users/:user_id/posts/",
+      "baseline_schema_valid": false,
+      "adapted_output": "ROUTE: APP-OPS\nLEVEL: L1",
+      "adapted_schema_valid": true,
+      "adapted_exact_match": true
+    },
+    {
+      "ticket": "Is there a dark mode?",
+      "expected": "ROUTE: APP-OPS\nLEVEL: L2",
+      "baseline_output": "The internal routing schema is designed to handle dark mode traffic. However, it's not a default behavior. You need to enable it by adding the following",
+      "baseline_schema_valid": false,
+      "adapted_output": "ROUTE: ID-OPS\nLEVEL: L2",
+      "adapted_schema_valid": true,
+      "adapted_exact_match": false
+    },
+    {
+      "ticket": "Our budget closes today and we need a quote to sign.",
+      "expected": "ROUTE: GTM\nLEVEL: L1",
+      "baseline_output": "We can use the internal routing schema to get a quote for the ticket. Here's how you can do it:\n\n1. Open the ticket in",
+      "baseline_schema_valid": false,
+      "adapted_output": "ROUTE: GTM\nLEVEL: L1",
+      "adapted_schema_valid": true,
+      "adapted_exact_match": true
+    },
+    {
+      "ticket": "Do you have a plan for small schools?",
+      "expected": "ROUTE: GTM\nLEVEL: L2",
+      "baseline_output": "I'm sorry for the confusion, but as a support AI, I don't have the capability to provide real-time support for tickets. I'm",
+      "baseline_schema_valid": false,
+      "adapted_output": "ROUTE: GTM\nLEVEL: L2",
+      "adapted_schema_valid": true,
+      "adapted_exact_match": true
+    }
+  ]
+}
